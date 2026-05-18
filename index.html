@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rankim's week 7 project</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-pink-100 pl-5 pr-5">
+    <h1> <b>MY TO-DO LIST</b></h1>
+    <br>
+    <p>Welcome to my to-do list! Here, you can add tasks that you need to complete. Simply enter a task in the input field and click the "Add Task" button to add it to your list. You can keep track of your tasks and stay organized!</p>
+    <br>
+    <form id="form">
+        <input class="border border-gray-500 w-auto py-2 px-4 focus:outline-none focus:ring-2 focus:ring-blue-500" type="text" id="task" placeholder="Enter a new task">
+        <button class="bg-orange-900 hover:bg-orange-700 border border-blue-900 text-white font-bold py-2 px-4 rounded-full" type="submit">Add Task</button>
+        <ul class="list-disc pl-5 space-y-2" id="task-list"></ul>
+        <p id="error"></p>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
